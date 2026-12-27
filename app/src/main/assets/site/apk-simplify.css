@@ -1,0 +1,80 @@
+/* App-only progressive disclosure. No selectors touch the home layout. */
+#app[data-page=squad],
+#app[data-page=stats] {padding-top:16px}
+#app[data-page=squad] .page-head {margin-bottom:12px;padding-bottom:6px}
+#app[data-page=squad] .page-head p:empty {display:none}
+#app[data-page=squad] .page-head h1 {font-size:clamp(25px,5.5vw,36px);line-height:1.2;margin:0}
+#app[data-page=squad] .controls {margin:10px 0 5px;gap:7px}
+#app[data-page=squad] .roster-group .squad-grid {gap:12px}
+#app[data-page=squad] .squad-simple-card {position:relative;padding:0}
+#app[data-page=squad] .squad-player-open {display:block;text-align:left;color:var(--ink);padding:0;width:100%;min-width:0}
+#app[data-page=squad] .squad-player-open .player-art {width:100%;height:auto;aspect-ratio:1/1;overflow:hidden}
+#app[data-page=squad] .squad-player-open .player-body {padding:8px 0 10px;display:grid;gap:3px}
+#app[data-page=squad] .squad-player-open .player-name {font-size:clamp(14px,3.5vw,20px);font-weight:700;margin:0;line-height:1.35;overflow-wrap:anywhere}
+.squad-core-stats {font-size:12px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+#app[data-page=squad] .squad-simple-card .star {position:absolute;z-index:4;inset:6px 6px auto auto;width:36px;height:36px;font-size:19px}
+#app[data-page=squad] .squad-simple-card .player-art .pos-label {font-weight:700;padding:4px 6px;top:6px;left:6px;font-size:11px}
+.simple-disclosure,.simple-detail,.simple-source {color:var(--muted);min-width:0}
+.simple-disclosure summary,.simple-detail summary,.simple-source summary {cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center;justify-content:space-between;min-height:42px;color:var(--ink);font-weight:700;font-size:14px}
+.simple-disclosure summary::-webkit-details-marker,.simple-detail summary::-webkit-details-marker,.simple-source summary::-webkit-details-marker {display:none}
+.simple-disclosure>summary::after,.simple-detail>summary::after,.simple-source>summary::after {content:"+";font-size:18px;color:var(--muted);margin-left:auto;flex:none}
+.simple-disclosure[open]>summary::after,.simple-detail[open]>summary::after,.simple-source[open]>summary::after {content:"−"}
+.simple-disclosure {border-bottom:1px solid var(--line);margin:3px 0}
+.simple-disclosure>summary span {font-size:11px;color:var(--muted);font-weight:500;margin-left:auto}
+.simple-detail {padding:0 0 6px;border-bottom:1px solid var(--line);margin:7px 0}
+.simple-detail>summary {min-height:45px}
+.simple-detail[open]>summary {margin-bottom:8px}
+.simple-source {font-size:11px;line-height:1.6;margin:8px 0}
+.simple-source>summary {font-size:12px;color:var(--muted);font-weight:500;justify-content:flex-start}
+.simple-source>summary::after {margin-left:0}
+.simple-source p {margin:0 0 8px}
+.simple-data-head {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.simple-data-head h1 {font-size:clamp(24px,6vw,34px);line-height:1.2;letter-spacing:-.025em;margin:0}
+.simple-data-head select {font-size:12px;max-width:46%;min-height:42px;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:4px 6px}
+.simple-data-scope {color:var(--muted);font-size:12px;margin:3px 0 8px}
+.simple-data-scope a {color:var(--red-dark);margin-left:4px}
+#app[data-page=stats] .dc-layout {margin:8px 0;gap:0}
+#app[data-page=stats] .dc-ranking,#app[data-page=stats] .dc-compare,#app[data-page=stats] #intel-tech-rank {border:0;box-shadow:none;padding:0;margin:0;background:transparent;border-radius:0}
+#app[data-page=stats] .dc-section-heading {margin-bottom:8px;align-items:center;gap:7px}
+#app[data-page=stats] .dc-section-heading h2 {font-size:19px}
+#app[data-page=stats] .dc-metric-tabs {margin-bottom:8px}
+#app[data-page=stats] .dc-ranking .dc-ranked-scroll {max-height:none;overflow-x:auto}
+#app[data-page=stats] .dc-ranked-table td {padding-top:8px;padding-bottom:8px}
+#app[data-page=stats] .dc-ranked-table td:last-child,#app[data-page=stats] .dc-ranked-table th:last-child {text-align:right}
+#app[data-page=stats] .dc-row-player .dc-thumb {width:32px;height:32px}
+#app[data-page=stats] .dc-compare .dc-radar-block {border:0;padding-inline:0;border-radius:0;background:transparent}
+#app[data-page=stats] .dc-compare .dc-section-heading h2 {display:none}
+#app[data-page=stats] .dc-compare .dc-section-heading p {margin:0}
+#app[data-page=stats] .dc-compare .dc-radar-title {margin-top:10px}
+#app[data-page=stats] .dc-compare .dc-radar-sub {font-size:12px}
+#app[data-page=fixtures] .compact-date {gap:3px}
+#app[data-page=fixtures] .compact-fixture-heading {padding-bottom:5px}
+#app[data-page=fixtures] .compact-list-toolbar {margin-bottom:2px}
+#app[data-page=fixtures] .compact-venue-marker {border:0;padding:0;font-weight:600;min-width:12px}
+#app[data-page=fixtures] .compact-comp-chips {padding-bottom:0}
+#app[data-page=fixtures] .compact-comp-chip {border:0;background:transparent;padding-inline:10px;min-height:36px;color:var(--muted)}
+#app[data-page=fixtures] .compact-comp-chip[aria-pressed=true] {background:var(--soft);color:var(--red-dark)}
+#app[data-page=fixtures] .compact-fixtures .compact-status-tabs button {min-height:39px}
+#app[data-page=fixtures] .compact-fixtures .group-heading {padding:6px 5px}
+#app[data-page=stats] #dc-technical .intel-head .intel-eyebrow {display:none}
+@media(max-width:400px){#app[data-page=squad] .squad-core-stats{font-size:11px}#app[data-page=squad] .squad-simple-card .star {width:34px;height:34px}}
+#app[data-page=squad] .simple-squad-head {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+#app[data-page=squad] .simple-squad-head h1 {font-size:clamp(23px,5.7vw,35px);margin:0;line-height:1.2;letter-spacing:-.025em;white-space:nowrap}
+#app[data-page=squad] .simple-squad-head .season-picker {margin:0;min-width:0;display:flex;align-items:center;gap:4px;font-size:11px;flex:0 1 auto}
+#app[data-page=squad] .simple-squad-head .season-picker select {min-width:0;max-width:100%;padding:5px 3px;font-size:12px;background:var(--surface);min-height:42px}
+#app[data-page=squad] .south-dfb-squad-mini {margin-top:10px}
+#app[data-page=squad] .south-dfb-squad-mini .south-dfb-panel {margin-top:3px}
+#app[data-page=squad] #squad-count {font-size:12px;margin:7px 0 10px}
+#app[data-page=squad] .roster-group .group-heading {padding:3px 0 6px;margin:0 0 10px;border-bottom:1px solid var(--line)}
+#app[data-page=squad] .roster-group .group-heading h2 {font-size:19px;margin:0;line-height:1.3}
+#app[data-page=squad] .roster-group .group-heading>span {font-size:12px}
+#app[data-page=squad] .squad-simple-card .star {width:44px;height:44px}
+
+/* Keep the close control within reach even at the bottom of a long detail. */
+.south-dialog-toolbar{position:sticky;top:0;height:0;z-index:12;pointer-events:none}
+.south-dialog-toolbar .close{pointer-events:auto;box-shadow:0 1px 6px #0002}
+.player-dialog,.match-dialog{overscroll-behavior:contain;scrollbar-gutter:stable}
+html:has(dialog[open]){overflow:hidden}
+.compact-match-tools .south-follow{min-width:44px;width:44px}
+.compact-match-tools{width:44px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}

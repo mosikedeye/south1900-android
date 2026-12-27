@@ -1,0 +1,166 @@
+/* Dark palette scoped to the explicit effective theme. Photos, crests, pitch
+   graphics, masthead composition, and daylight design are not filtered. */
+html[data-theme="dark"] {
+  --paper:#161617;--surface:#202022;--ink:#f1efec;--muted:#b5b3b0;--line:#39383b;
+  --soft:#2b2a2d;--white:#fff;--red:#f04f69;--red-dark:#ff8294;--dark:#29272a;--green:#8bc8a2;
+  --south-button:#b80e34;--south-button-hover:#97122f;--south-red-tint:#38232b;--south-green-tint:#24382e;
+  --south-raised:#29282b;--south-field:#252427;--south-amber:#e9c58a; color-scheme:dark;
+  color:var(--ink);background:var(--paper)
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .footer,
+html[data-theme="dark"] .hero { background:var(--paper);color:var(--ink) }
+html[data-theme="dark"] #nav.apk-bottom-nav {background:#202022;border-color:var(--line)}
+html[data-theme="dark"] #nav.apk-bottom-nav a {color:var(--muted)}
+html[data-theme="dark"] #nav.apk-bottom-nav a.active {color:var(--red-dark)}
+html[data-theme="dark"] .button.primary,
+html[data-theme="dark"] .dc-metric-tabs button[aria-pressed=true] {background:var(--south-button);border-color:var(--south-button);color:white}
+html[data-theme="dark"] .button.primary:hover {background:var(--south-button-hover);border-color:var(--south-button-hover);color:white}
+html[data-theme="dark"] .button:not(.primary):hover,
+html[data-theme="dark"] .button.outline:hover,
+html[data-theme="dark"] .chip:hover {background:var(--south-raised);color:var(--ink);border-color:var(--muted)}
+html[data-theme="dark"] .button.outline {border-color:var(--line)}
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .comparison-card,
+html[data-theme="dark"] .source,
+html[data-theme="dark"] .player-card,
+html[data-theme="dark"] .time-unit,
+html[data-theme="dark"] .player-dialog,
+html[data-theme="dark"] .match-dialog,
+html[data-theme="dark"] .table th,
+html[data-theme="dark"] .dc-leader,
+html[data-theme="dark"] .detail-empty {background:var(--surface);color:var(--ink)}
+html[data-theme="dark"] .player-dialog::backdrop,
+html[data-theme="dark"] .match-dialog::backdrop {background:#09090bc0}
+html[data-theme="dark"] .toast {background:#37363a;color:white;border-color:var(--line)}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .chip[aria-pressed=true],
+html[data-theme="dark"] .table tr.highlight,
+html[data-theme="dark"] .match-row.is-next,
+html[data-theme="dark"] .comparison-card.active-season,
+html[data-theme="dark"] .dc-leader.dc-first {background:var(--south-red-tint);border-color:#6f3d49;color:var(--ink)}
+html[data-theme="dark"] .tag,
+html[data-theme="dark"] .chip[aria-pressed=true] {color:var(--red-dark)}
+html[data-theme="dark"] .table tbody tr:not(.highlight):hover,
+html[data-theme="dark"] .mini-button:hover,
+html[data-theme="dark"] .archive-player:hover,
+html[data-theme="dark"] .archive-player:focus-visible {background:var(--south-raised)}
+html[data-theme="dark"] .points-track,
+html[data-theme="dark"] .dc-ranking-track,
+html[data-theme="dark"] .dc-number,
+html[data-theme="dark"] .dc-metric-bars div,
+html[data-theme="dark"] .stat-track {background:var(--soft)}
+html[data-theme="dark"] .points-track i {background:#aaa6aa}
+html[data-theme="dark"] .highlight .points-track i {background:var(--red)}
+html[data-theme="dark"] .search-wrap input,
+html[data-theme="dark"] .dc-pos-label select,
+html[data-theme="dark"] .dc-select-label select,
+html[data-theme="dark"] .chip,
+html[data-theme="dark"] .sync-strip,
+html[data-theme="dark"] .season-state.archive {background:var(--south-field);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .season-picker select,
+html[data-theme="dark"] .timezone select {background:linear-gradient(45deg,transparent 50%,var(--muted) 50%) calc(100% - 16px) center/6px 6px no-repeat,linear-gradient(135deg,var(--muted) 50%,transparent 50%) calc(100% - 10px) center/6px 6px no-repeat,var(--surface);color:var(--ink)}
+html[data-theme="dark"] .segmented {background:var(--south-field);border-color:var(--line)}
+html[data-theme="dark"] .segmented button[aria-pressed=true] {background:var(--south-raised);color:var(--ink);box-shadow:none}
+html[data-theme="dark"] .segmented button:hover:not([aria-pressed=true]) {background:var(--soft)}
+html[data-theme="dark"] .season-state {background:var(--south-green-tint);color:var(--green)}
+html[data-theme="dark"] .match-status.w,
+html[data-theme="dark"] .status.w {color:var(--green)}
+html[data-theme="dark"] .match-status.d,
+html[data-theme="dark"] .status.d {color:var(--south-amber)}
+html[data-theme="dark"] .match-status.l,
+html[data-theme="dark"] .status.l {color:var(--red-dark)}
+/* Photos stay natural. Make frames and portrait labels intentionally distinct. */
+html[data-theme="dark"] #app[data-page=home] .hero .photo-field .print,
+html[data-theme="dark"] .print {background:#efedeb;border-color:#dad7d3;box-shadow:0 2px 8px #0008}
+html[data-theme="dark"] .print figcaption {color:#4d4946}
+html[data-theme="dark"] #app[data-page=squad] .player-art,
+html[data-theme="dark"] #app[data-page=squad] .player-card .player-art.has-photo,
+html[data-theme="dark"] .player-art.official-art,
+html[data-theme="dark"] .player-art,
+html[data-theme="dark"] .player-art.has-photo,
+html[data-theme="dark"] .dc-portrait {background:#343338}
+html[data-theme="dark"] #app[data-page=squad] .player-card .player-art.gk,
+html[data-theme="dark"] .player-art.official-art.gk,
+html[data-theme="dark"] .player-art.gk {background:#303d35}
+html[data-theme="dark"] .player-art.official-art .player-number,
+html[data-theme="dark"] .player-number {color:#d1cdca}
+html[data-theme="dark"] #app[data-page=squad] .player-card .pos-label,
+html[data-theme="dark"] #app[data-page=squad] .player-card .star,
+html[data-theme="dark"] .star,
+html[data-theme="dark"] .player-art.official-art .official-credit {background:#242328ed;color:#f1eeec;border-color:var(--line)}
+html[data-theme="dark"] .star[aria-pressed=true] {color:var(--red-dark)}
+html[data-theme="dark"] .photo-year {color:var(--muted)}
+html[data-theme="dark"] .dc-metric-values b:last-child {color:var(--muted)}
+/* Honors uses locally scoped hard-coded colors: retain dramatic photo sections,
+   darken only catalog cards and controls, avoid disturbing historic photographs. */
+html[data-theme="dark"] .hon-wrap {--hon-border:var(--line);--hon-cream:var(--surface)}
+html[data-theme="dark"] .hon-wrap .hon-stat-card,
+html[data-theme="dark"] .hon-wrap .hon-time-row,
+html[data-theme="dark"] .hon-wrap .hon-ms,
+html[data-theme="dark"] .hon-wrap .hon-game {background:var(--surface);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .hon-wrap .hon-stat-number small,
+html[data-theme="dark"] .hon-wrap .hon-time-year small,
+html[data-theme="dark"] .hon-wrap .hon-time-tag small,
+html[data-theme="dark"] .hon-wrap .hon-game-top,
+html[data-theme="dark"] .hon-wrap .hon-empty,
+html[data-theme="dark"] .hon-wrap .hon-controls label {color:var(--muted)}
+html[data-theme="dark"] .hon-wrap .hon-time-year,
+html[data-theme="dark"] .hon-wrap .hon-time-tag {border-color:var(--line)}
+html[data-theme="dark"] .hon-wrap .hon-time-year strong,
+html[data-theme="dark"] .hon-wrap .hon-game h3,
+html[data-theme="dark"] .hon-wrap .hon-footer strong {color:var(--ink)}
+html[data-theme="dark"] .hon-wrap .hon-time-tag>span,
+html[data-theme="dark"] .hon-wrap .hon-stat-action,
+html[data-theme="dark"] .hon-wrap .hon-ms>span {color:var(--red-dark)}
+html[data-theme="dark"] .hon-wrap .hon-controls,
+html[data-theme="dark"] .hon-wrap .hon-time-tag,
+html[data-theme="dark"] .hon-wrap .hon-controls select,
+html[data-theme="dark"] .hon-wrap .hon-controls input {background:var(--south-field);color:var(--ink);border-color:var(--line)}
+html[data-theme="dark"] .hon-wrap .hon-time-tag:hover {background:var(--south-red-tint)}
+html[data-theme="dark"] .hon-wrap .hon-reset {background:var(--south-raised);color:var(--ink);border-color:var(--line)}
+/* Match details: keep the original pitch, shirt colors and line geometry. */
+html[data-theme="dark"] .pitch-card {background:var(--surface);border-color:var(--line)}
+html[data-theme="dark"] .pitch-intro,
+html[data-theme="dark"] .pitch-side-label,
+html[data-theme="dark"] .pitch-disclaimer {color:var(--muted)}
+html[data-theme="dark"] .pitch-card-header h4 {color:var(--ink)}
+html[data-theme="dark"] .pitch-verified {color:var(--green);border-color:#496454}
+html[data-theme="dark"] .pitch-formation {color:var(--red-dark);background:var(--south-red-tint)}
+html[data-theme="dark"] .pitch-card-opponent .pitch-formation {color:var(--green);background:var(--south-green-tint)}
+html[data-theme="dark"] .pitch-shape-note {background:var(--south-field);color:var(--muted)}
+html[data-theme="dark"] .south-toggle:not(:checked) {background:#626165;border-color:#737174}
+html[data-theme="dark"] .south-toggle:checked {background:var(--south-button);border-color:var(--south-button)}
+html[data-theme="dark"] .south-person-summary img {background:#323135}
+html[data-theme="dark"] .south-crest-pair .badge {background:#e6e3df}
+/* Keep generic native input and option text legible across added catalogue pages. */
+html[data-theme="dark"] select,html[data-theme="dark"] input:not([type=checkbox]):not([type=radio]) {color:var(--ink);border-color:var(--line);background-color:var(--surface)}
+html[data-theme="dark"] select option {background:var(--surface);color:var(--ink)}
+html[data-theme="dark"] .story-feature {background:#90112b;color:white}
+html[data-theme="dark"] .story-text .button:hover {background:#6d1326;color:white}
+html[data-theme="dark"] .south-focus-teams .badge {background:#e6e3df}
+/* Historic squad catalogue has its own light CSS; explicitly map its theme. */
+html[data-theme="dark"] .ahr-row,
+html[data-theme="dark"] .ahr-change-grid>div {background:var(--surface);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .ahr-tools select,
+html[data-theme="dark"] .ahr-tools input,
+html[data-theme="dark"] .ahr-tabs button:not([aria-pressed=true]),
+html[data-theme="dark"] .ahr-details,
+html[data-theme="dark"] .ahr-change {background:var(--south-field);border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .ahr-tabs button[aria-pressed=true] {background:var(--south-button);color:white}
+html[data-theme="dark"] .ahr-summary b,
+html[data-theme="dark"] .ahr-arrow,
+html[data-theme="dark"] .ahr-num {color:var(--red-dark)}
+html[data-theme="dark"] .ahr-name small,
+html[data-theme="dark"] .ahr-stat small,
+html[data-theme="dark"] .ahr-caution,
+html[data-theme="dark"] .ahr-foot,
+html[data-theme="dark"] .ahr-change>p,
+html[data-theme="dark"] .ahr-group h2 small,
+html[data-theme="dark"] .ahr-empty {color:var(--muted)}
+html[data-theme="dark"] .ahr-summary,
+html[data-theme="dark"] .ahr-details td,
+html[data-theme="dark"] .ahr-details th,
+html[data-theme="dark"] .ahr-foot {border-color:var(--line)}
+html[data-theme="dark"] .ahr-change-grid span {border-color:var(--line);color:var(--ink)}

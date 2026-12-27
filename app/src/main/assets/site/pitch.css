@@ -1,0 +1,42 @@
+/* Match tactical visualisations. Scoped styles do not change the rest of the site. */
+.pitch-overview { min-width: 0; width: 100%; }
+.pitch-intro { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; margin: .25rem 0 .8rem; font-size: .75rem; color: #737475; }
+.pitch-legend { display: inline-flex; align-items: center; gap: .38rem; }
+.pitch-legend i { width: .7rem; height: .7rem; background: #d70935; border-radius: 50%; box-shadow: 0 0 0 2px #f1d4da; }
+.pitch-legend-away i { background: #e4eadf; box-shadow: 0 0 0 2px #526859; }
+.pitch-verified { margin-left: auto; font-weight: 600; color: #266447; border: 1px solid #b8d4c2; border-radius: 3px; padding: .18rem .45rem; }
+.pitch-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .85rem; min-width: 0; align-items: start; }
+.pitch-card { min-width: 0; border: 1px solid #e4e2de; border-radius: 8px; overflow: hidden; background: #fbfaf7; }
+.pitch-card-header { min-width: 0; display: flex; align-items: center; justify-content: space-between; padding: .7rem .8rem .75rem; gap: .5rem; }
+.pitch-card-header > div { min-width: 0; }
+.pitch-side-label { color: #74706d; font-size: .66rem; letter-spacing: .055em; display: block; }
+.pitch-card-header h4 { margin: .24rem 0 0; color: #211d1c; font-size: .88rem; line-height: 1.25; }
+.pitch-formation { font-size: .8rem; font-weight: 700; letter-spacing: .04em; font-variant-numeric: tabular-nums; color: #9f1533; background: #f8e8eb; padding: .3rem .48rem; border-radius: 4px; flex-shrink: 0; white-space: nowrap; }
+.pitch-card-opponent .pitch-formation { background: #e8eeeb; color: #36574a; }
+.pitch-board { position: relative; display: grid; isolation: isolate; width: 100%; min-height: 22rem; height: auto; aspect-ratio: .78; box-sizing: border-box; background: repeating-linear-gradient(180deg,#1e513a 0%,#1e513a 12.5%,#245b41 12.5%,#245b41 25%); overflow: hidden; }
+.pitch-board::after { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: radial-gradient(ellipse at center,transparent 25%,#081b143b 100%); }
+.pitch-lines { display: block; position: absolute; width: 100%; height: 100%; inset: 0; fill: none; stroke: #d2e4cf; stroke-width: 1; stroke-opacity: .55; pointer-events: none; z-index: -1; }
+.pitch-turf-spot { fill: #d2e4cf; stroke: none; }
+.pitch-direction { position: absolute; top: .54rem; right: .6rem; color: #e4f0df; font-size: .65rem; opacity: .88; letter-spacing: .03em; }
+.pitch-direction span { font-size: .9rem; line-height: .7; }
+.pitch-squad { min-width: 0; min-height: 0; display: grid; grid-template-rows: repeat(var(--pitch-rows),minmax(0,1fr)); align-items: center; width: 100%; padding: 2rem .45rem .65rem; box-sizing: border-box; }
+.pitch-line { display: flex; align-items: flex-start; justify-content: space-evenly; gap: .15rem; min-width: 0; }
+.pitch-player { flex: 1 1 0; max-width: 7.1rem; min-width: 0; text-align: center; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; }
+.pitch-dot { width: 1.36rem; height: 1.36rem; display: grid; place-items: center; border: 1.5px solid #f9d3d9; border-radius: 50%; background: linear-gradient(145deg,#f63553,#b30426); color: #fff; font-size: .51rem; font-weight: 800; box-shadow: 0 2px 6px #071b14a0; line-height: 1; flex-shrink: 0; }
+.pitch-card-opponent .pitch-dot { background: linear-gradient(145deg,#fff,#b6d0b8); border-color: #f4fbf1; color: #21362b; }
+.pitch-player-label { max-width: 100%; color: #f6faf4; font-size: .69rem; font-weight: 650; line-height: 1.18; overflow-wrap: anywhere; text-wrap: pretty; text-shadow: 0 1px 3px #0a2019,0 1px 4px #0a2019; }
+.pitch-shape-note { margin: 0; padding: .52rem .75rem; color: #665e58; font-size: .72rem; line-height: 1.5; background: #f1ede6; }
+.pitch-disclaimer { font-size: .72rem; color: #6d6864; line-height: 1.6; margin: .65rem 0 0; }
+@media(max-width:680px) {
+ .pitch-grid { grid-template-columns: minmax(0,1fr); gap: .8rem; }
+ .pitch-board { aspect-ratio: .85; min-height: 23rem; }
+ .pitch-card-header { padding: .75rem; }
+ .pitch-player-label { font-size: .77rem; }
+ .pitch-squad { padding: 2rem .6rem .8rem; }
+ .pitch-dot { width: 1.5rem; height: 1.5rem; }
+}
+@media(max-width:365px) {
+ .pitch-board { min-height: 24rem; aspect-ratio: .72; }
+ .pitch-squad { padding-inline: .3rem; }
+ .pitch-player-label { font-size: .68rem; }
+}

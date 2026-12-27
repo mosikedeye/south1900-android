@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+signing.properties
+.gradle/
+build/
+node_modules/
+.DS_Store
+*.log
+.openai/

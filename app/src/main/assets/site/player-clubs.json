@@ -1,0 +1,710 @@
+{
+  "scope": "拜仁官方个人档案所列俱乐部履历，包含青训与租借；未获官方日期时仅标明已知区间。非全部比赛统计。",
+  "players": {
+    "Manuel Neuer": {
+      "source": "https://fcbayern.com/en/teams/first-team/manuel-neuer",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2011–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "FC Schalke 04",
+          "period": "1991–2011",
+          "type": "青训→一线队（2005年签职业合同）"
+        }
+      ]
+    },
+    "Dayot Upamecano": {
+      "source": "https://fcbayern.com/en/teams/first-team/dayot-upamecano",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2021–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "RB Leipzig",
+          "period": "2017–2021",
+          "type": "一线队"
+        },
+        {
+          "club": "Red Bull Salzburg",
+          "period": "2015–2016",
+          "type": "一线队"
+        },
+        {
+          "club": "Valenciennes",
+          "period": "2013–2015",
+          "type": "青训"
+        },
+        {
+          "club": "FC Prey",
+          "period": "2009–2013",
+          "type": "青训"
+        },
+        {
+          "club": "Évreux FC",
+          "period": "2008–2009",
+          "type": "青训"
+        },
+        {
+          "club": "VS Angers",
+          "period": "2004–2007",
+          "type": "青训"
+        }
+      ]
+    },
+    "Minjae Kim": {
+      "source": "https://fcbayern.com/en/teams/first-team/minjae-kim",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2023–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Napoli",
+          "period": "2022–2023",
+          "type": "一线队"
+        },
+        {
+          "club": "Fenerbahçe",
+          "period": "2021–2022",
+          "type": "一线队"
+        },
+        {
+          "club": "Beijing Guoan",
+          "period": "2019–2021",
+          "type": "一线队"
+        },
+        {
+          "club": "Jeonbuk Hyundai Motors",
+          "period": "2017–2019",
+          "type": "一线队"
+        },
+        {
+          "club": "Gyeongju KHNP",
+          "period": "2016–2017",
+          "type": "一线队"
+        }
+      ]
+    },
+    "Jonathan Tah": {
+      "source": "https://fcbayern.com/en/teams/first-team/jonathan-tah",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2025–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Bayer 04 Leverkusen",
+          "period": "2015–2025",
+          "type": "一线队"
+        },
+        {
+          "club": "Fortuna Düsseldorf",
+          "period": "2014–2015",
+          "type": "租借"
+        },
+        {
+          "club": "Hamburger SV",
+          "period": "2009–2014",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "SC Concordia Hamburg",
+          "period": "2009",
+          "type": "青训"
+        },
+        {
+          "club": "Altona 93",
+          "period": "2000–2009",
+          "type": "青训"
+        }
+      ]
+    },
+    "Joshua Kimmich": {
+      "source": "https://fcbayern.com/en/teams/first-team/joshua-kimmich",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2015–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "RB Leipzig",
+          "period": "2013–2015",
+          "type": "一线队"
+        },
+        {
+          "club": "VfB Stuttgart",
+          "period": "2007–2013",
+          "type": "青训"
+        },
+        {
+          "club": "VfB Bösingen",
+          "period": "2007年前",
+          "type": "青训"
+        }
+      ]
+    },
+    "Serge Gnabry": {
+      "source": "https://fcbayern.com/en/teams/first-team/serge-gnabry",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2017签约、2018归队–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "period": "2017–2018",
+          "type": "租借"
+        },
+        {
+          "club": "Werder Bremen",
+          "period": "2016–2017",
+          "type": "一线队"
+        },
+        {
+          "club": "Arsenal",
+          "period": "2011–2016",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "West Bromwich Albion",
+          "period": "2015–2016",
+          "type": "租借"
+        },
+        {
+          "club": "VfB Stuttgart",
+          "period": "2005–2011",
+          "type": "青训"
+        },
+        {
+          "club": "TSF Ditzingen",
+          "period": "2003–2005",
+          "type": "青训"
+        },
+        {
+          "club": "TSV Weissach",
+          "period": "1999–2003",
+          "type": "青训"
+        }
+      ]
+    },
+    "Tom Bischof": {
+      "source": "https://fcbayern.com/en/teams/first-team/tom-bischof",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2025–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "period": "2021–2025",
+          "type": "一线队"
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "period": "2015–2021",
+          "type": "青训"
+        },
+        {
+          "club": "SV Amorbach",
+          "period": "2008–2015",
+          "type": "青训"
+        }
+      ]
+    },
+    "Harry Kane": {
+      "source": "https://fcbayern.com/en/teams/first-team/harry-kane",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2023–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Tottenham Hotspur",
+          "period": "2009–2023",
+          "type": "青训→一线队（热刺档案）"
+        },
+        {
+          "club": "Leicester City",
+          "period": "2013年",
+          "type": "租借"
+        },
+        {
+          "club": "Norwich City",
+          "period": "2012–2013",
+          "type": "租借"
+        },
+        {
+          "club": "Millwall",
+          "period": "2012年",
+          "type": "租借"
+        },
+        {
+          "club": "Leyton Orient",
+          "period": "2011年",
+          "type": "租借"
+        }
+      ],
+      "additionalSources": [
+        "https://www.tottenhamhotspur.com/news/1181210",
+        "https://www.tottenhamhotspur.com/news/1022992/new-contract-and-leicester-loan-for-kane",
+        "https://www.lcfc.com/media-article/%27Stability-Needed-At-Spurs%27-A-Journalist%27s-Take-On-Tottenham"
+      ]
+    },
+    "Jamal Musiala": {
+      "source": "https://fcbayern.com/en/teams/first-team/jamal-musiala",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2019–至今",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "Chelsea",
+          "period": "2011–2019",
+          "type": "青训"
+        },
+        {
+          "club": "Southampton",
+          "period": "2010–2011",
+          "type": "青训"
+        },
+        {
+          "club": "TSV Lehnerz",
+          "period": "2008–2010",
+          "type": "青训"
+        }
+      ]
+    },
+    "Nathaniel Brown": {
+      "source": "https://fcbayern.com/en/teams/first-team/nathaniel-brown",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2026–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Eintracht Frankfurt",
+          "period": "2024–2026",
+          "type": "一线队"
+        },
+        {
+          "club": "1. FC Nürnberg",
+          "period": "2016–2024",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "SSV Jahn Regensburg",
+          "period": "2012–2016",
+          "type": "青训"
+        },
+        {
+          "club": "TSV Kümmersbruck",
+          "period": "2008–2012",
+          "type": "青训"
+        }
+      ]
+    },
+    "Luis Díaz": {
+      "source": "https://fcbayern.com/en/teams/first-team/luis-diaz",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2025–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Liverpool FC",
+          "period": "2022–2025",
+          "type": "一线队"
+        },
+        {
+          "club": "FC Porto",
+          "period": "2019–2022",
+          "type": "一线队"
+        },
+        {
+          "club": "Atlético Junior",
+          "period": "2017–2019",
+          "type": "一线队"
+        },
+        {
+          "club": "FC Barranquilla",
+          "period": "2017年前"
+        }
+      ]
+    },
+    "Michael Olise": {
+      "source": "https://fcbayern.com/en/teams/first-team/michael-olise",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2024–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Crystal Palace",
+          "period": "2021–2024",
+          "type": "一线队"
+        },
+        {
+          "club": "Reading",
+          "period": "2017–2021",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "Manchester City",
+          "period": "2016–2017",
+          "type": "青训"
+        },
+        {
+          "club": "Chelsea",
+          "period": "2009–2016",
+          "type": "青训"
+        },
+        {
+          "club": "Arsenal",
+          "period": "2009",
+          "type": "青训"
+        }
+      ]
+    },
+    "Alphonso Davies": {
+      "source": "https://fcbayern.com/en/teams/first-team/alphonso-davies",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2019–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Vancouver Whitecaps",
+          "period": "2016–2018",
+          "type": "一线队"
+        },
+        {
+          "club": "Vancouver Whitecaps 2",
+          "period": "2016",
+          "type": "预备队"
+        },
+        {
+          "club": "Vancouver Whitecaps Academy",
+          "period": "2015–2016",
+          "type": "青训"
+        }
+      ],
+      "additionalSources": [
+        "https://www.whitecapsfc.com/news/whitecaps-fc-agree-mls-record-breaking-transfer-homegrown-midfielder-alphonso-da"
+      ]
+    },
+    "Hiroki Ito": {
+      "source": "https://fcbayern.com/en/teams/first-team/hiroki-ito",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2024–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "VfB Stuttgart",
+          "period": "2021–2024",
+          "type": "一线队"
+        },
+        {
+          "club": "Júbilo Iwata",
+          "period": "2021年前",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "Nagoya Grampus",
+          "period": "2019",
+          "type": "租借"
+        }
+      ]
+    },
+    "Sacha Boey": {
+      "source": "https://fcbayern.com/en/teams/first-team/sacha-boey",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2026年夏归队–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Galatasaray",
+          "period": "2026年2–6月",
+          "type": "租借"
+        },
+        {
+          "club": "FC Bayern",
+          "period": "2024–2026年2月",
+          "type": "一线队"
+        },
+        {
+          "club": "Galatasaray",
+          "period": "2021–2024",
+          "type": "一线队"
+        },
+        {
+          "club": "Dijon",
+          "period": "2020/21",
+          "type": "租借"
+        },
+        {
+          "club": "Stade Rennes",
+          "period": "2014–2020",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "Red Star FC",
+          "period": "2012–2014",
+          "type": "青训"
+        },
+        {
+          "club": "Romainville",
+          "period": "2011–2012",
+          "type": "青训"
+        }
+      ]
+    },
+    "Sven Ulreich": {
+      "source": "https://fcbayern.com/en/teams/first-team/sven-ulreich",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2021–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Hamburger SV",
+          "period": "2020–2021",
+          "type": "一线队"
+        },
+        {
+          "club": "FC Bayern",
+          "period": "2015–2020",
+          "type": "一线队"
+        },
+        {
+          "club": "VfB Stuttgart",
+          "period": "1998–2015",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "TSV Schornbach",
+          "period": "1994–1998",
+          "type": "青训"
+        },
+        {
+          "club": "TSV Lichtenwald",
+          "period": "1993–1994",
+          "type": "青训"
+        }
+      ]
+    },
+    "Konrad Laimer": {
+      "source": "https://fcbayern.com/en/teams/first-team/konrad-laimer",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2023–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "RB Leipzig",
+          "period": "2017–2023",
+          "type": "一线队"
+        },
+        {
+          "club": "Red Bull Salzburg",
+          "period": "2014–2017",
+          "type": "一线队"
+        },
+        {
+          "club": "FC Liefering",
+          "period": "2014–2015"
+        },
+        {
+          "club": "Red Bull Salzburg",
+          "period": "2007–2014",
+          "type": "青训"
+        },
+        {
+          "club": "USC Abersee",
+          "period": "2002–2007",
+          "type": "青训"
+        }
+      ]
+    },
+    "Ismael Saibari": {
+      "source": "https://fcbayern.com/en/teams/first-team/ismael-saibari",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2026–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "PSV Eindhoven",
+          "period": "2020–2026"
+        },
+        {
+          "club": "KRC Genk",
+          "period": "2017–2020",
+          "type": "青训"
+        },
+        {
+          "club": "KV Mechelen",
+          "period": "2015–2017",
+          "type": "青训"
+        },
+        {
+          "club": "RSC Anderlecht",
+          "period": "2015年前",
+          "type": "青训"
+        }
+      ]
+    },
+    "Bara Sapoko Ndiaye": {
+      "source": "https://fcbayern.com/en/teams/first-team/bara-sapoko-ndiaye",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2026年1月租借、同年夏转正–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Gambinos Stars Africa",
+          "period": "2026年加盟拜仁前",
+          "type": "青训"
+        }
+      ]
+    },
+    "Jonas Urbig": {
+      "source": "https://fcbayern.com/en/teams/first-team/jonas-urbig",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2025–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "1. FC Köln",
+          "period": "2024–2025",
+          "type": "一线队"
+        },
+        {
+          "club": "SpVgg Greuther Fürth",
+          "period": "2023–2024",
+          "type": "租借"
+        },
+        {
+          "club": "SSV Jahn Regensburg",
+          "period": "2023",
+          "type": "租借"
+        },
+        {
+          "club": "1. FC Köln",
+          "period": "2012–2023",
+          "type": "青训"
+        }
+      ]
+    },
+    "Lennart Karl": {
+      "source": "https://fcbayern.com/en/teams/first-team/lennart-karl",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2022–至今",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "SV Viktoria Aschaffenburg",
+          "period": "2022年1–6月",
+          "type": "青训"
+        },
+        {
+          "club": "Eintracht Frankfurt",
+          "period": "2017–2021",
+          "type": "青训"
+        },
+        {
+          "club": "SV Viktoria Aschaffenburg",
+          "period": "2017年前",
+          "type": "青训"
+        }
+      ]
+    },
+    "Josip Stanišić": {
+      "source": "https://fcbayern.com/en/teams/first-team/josip-stani%C5%A1i%C4%87",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2024年归队–至今",
+          "type": "一线队"
+        },
+        {
+          "club": "Bayer 04 Leverkusen",
+          "period": "2023–2024",
+          "type": "租借"
+        },
+        {
+          "club": "FC Bayern",
+          "period": "2017–2023",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "SC Fürstenfeldbruck",
+          "period": "2015–2017",
+          "type": "青训"
+        },
+        {
+          "club": "TSV 1860 München",
+          "period": "2015年前",
+          "type": "青训"
+        }
+      ]
+    },
+    "Aleksandar Pavlović": {
+      "source": "https://fcbayern.com/en/teams/first-team/aleksandar-pavlovic",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2011–至今",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "SC Fürstenfeldbruck",
+          "period": "2011年前",
+          "type": "青训"
+        }
+      ]
+    },
+    "David Santos Daiber": {
+      "source": "https://fcbayern.com/en/teams/first-team/david-santos-daiber",
+      "clubs": [
+        {
+          "club": "FC Bayern",
+          "period": "2016–至今",
+          "type": "青训→一线队"
+        },
+        {
+          "club": "TSV Milbertshofen",
+          "period": "2016年前",
+          "type": "青训"
+        }
+      ]
+    }
+  }
+}

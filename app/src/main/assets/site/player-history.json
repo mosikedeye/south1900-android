@@ -1,0 +1,2919 @@
+{
+  "scope": "各历史赛季拜仁一线队德甲至少出场一次球员；生涯为DFB记录的德甲/德乙完整赛季（不包含其他国家联赛、未完结赛季）",
+  "seasons": {
+    "2023/24": {
+      "competition": "德甲",
+      "source": "https://datencenter.dfb.de/en/competitions/bundesliga/seasons/18805/teams/bayern-munich",
+      "players": [
+        {
+          "en": "Harry Kane",
+          "name": "哈里·凯恩",
+          "position": "前锋",
+          "number": 9,
+          "apps": 32,
+          "goals": 36,
+          "source": "https://datencenter.dfb.de/en/data-center/people/harry-kane/player"
+        },
+        {
+          "en": "Thomas Müller",
+          "name": "托马斯·穆勒",
+          "position": "前锋",
+          "number": 25,
+          "apps": 31,
+          "goals": 5,
+          "source": "https://datencenter.dfb.de/en/data-center/people/thomas-muller/player"
+        },
+        {
+          "en": "Leon Goretzka",
+          "name": "莱昂·格雷茨卡",
+          "position": "中场",
+          "number": 8,
+          "apps": 30,
+          "goals": 6,
+          "source": "https://datencenter.dfb.de/en/data-center/people/leon-goretzka/player"
+        },
+        {
+          "en": "Mathys Tel",
+          "name": "马蒂斯·特尔",
+          "position": "前锋",
+          "number": 39,
+          "apps": 30,
+          "goals": 7,
+          "source": "https://datencenter.dfb.de/en/data-center/people/405047/player"
+        },
+        {
+          "en": "Alphonso Davies",
+          "name": "阿方索·戴维斯",
+          "position": "后卫",
+          "number": 19,
+          "apps": 29,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/388123/player"
+        },
+        {
+          "en": "Konrad Laimer",
+          "name": "康拉德·莱默尔",
+          "position": "中场",
+          "number": 27,
+          "apps": 29,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/konrad-laimer/player"
+        },
+        {
+          "en": "Joshua Kimmich",
+          "name": "约书亚·基米希",
+          "position": "中场",
+          "number": 6,
+          "apps": 28,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/joshua-kimmich/player"
+        },
+        {
+          "en": "Leroy Sané",
+          "name": "勒罗伊·萨内",
+          "position": "前锋",
+          "number": 10,
+          "apps": 27,
+          "goals": 8,
+          "source": "https://datencenter.dfb.de/en/data-center/people/leroy-sane/player"
+        },
+        {
+          "en": "Eric Maxim Choupo-Moting",
+          "name": "埃里克·马克西姆·舒波-莫廷",
+          "position": "前锋",
+          "number": 13,
+          "apps": 27,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/eric-maxim-choupo-moting/player"
+        },
+        {
+          "en": "Dayot Upamecano",
+          "name": "达约·于帕梅卡诺",
+          "position": "后卫",
+          "number": 2,
+          "apps": 25,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/dayot-upamecano/player"
+        },
+        {
+          "en": "Minjae Kim",
+          "name": "金玟哉",
+          "position": "后卫",
+          "number": 3,
+          "apps": 25,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/400968/player"
+        },
+        {
+          "en": "Jamal Musiala",
+          "name": "贾马尔·穆西亚拉",
+          "position": "中场",
+          "number": 42,
+          "apps": 24,
+          "goals": 10,
+          "source": "https://datencenter.dfb.de/en/data-center/people/383271/player"
+        },
+        {
+          "en": "Manuel Neuer",
+          "name": "曼努埃尔·诺伊尔",
+          "position": "门将",
+          "number": 1,
+          "apps": 23,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/manuel-neuer/player"
+        },
+        {
+          "en": "Matthijs de Ligt",
+          "name": "马泰斯·德利赫特",
+          "position": "后卫",
+          "number": 4,
+          "apps": 22,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/matthijs-de-ligt/player"
+        },
+        {
+          "en": "Raphaël Guerreiro",
+          "name": "拉斐尔·格雷罗",
+          "position": "后卫",
+          "number": 22,
+          "apps": 20,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/raphael-guerreiro/player"
+        },
+        {
+          "en": "Noussair Mazraoui",
+          "name": "努赛尔·马兹拉维",
+          "position": "后卫",
+          "number": 40,
+          "apps": 19,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/noussair-mazraoui/player"
+        },
+        {
+          "en": "Aleksandar Pavlović",
+          "name": "亚历山大·帕夫洛维奇",
+          "position": "中场",
+          "number": 45,
+          "apps": 19,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/385291/player"
+        },
+        {
+          "en": "Kingsley Coman",
+          "name": "金斯利·科曼",
+          "position": "前锋",
+          "number": 11,
+          "apps": 17,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/kingsley-coman/player"
+        },
+        {
+          "en": "Eric Dier",
+          "name": "埃里克·戴尔",
+          "position": "后卫",
+          "number": 15,
+          "apps": 15,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/eric-dier/player"
+        },
+        {
+          "en": "Sven Ulreich",
+          "name": "斯文·乌尔赖希",
+          "position": "门将",
+          "number": 26,
+          "apps": 11,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/sven-ulreich/player"
+        },
+        {
+          "en": "Serge Gnabry",
+          "name": "塞尔日·格纳布里",
+          "position": "前锋",
+          "number": 7,
+          "apps": 10,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/serge-gnabry/player"
+        },
+        {
+          "en": "Bryan Zaragoza",
+          "name": "布赖恩·萨拉戈萨",
+          "position": "前锋",
+          "number": 17,
+          "apps": 7,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/422183/player"
+        },
+        {
+          "en": "Lovro Zvonarek",
+          "name": "洛夫罗·兹沃纳雷克",
+          "position": "中场",
+          "number": 34,
+          "apps": 5,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/409218/player"
+        },
+        {
+          "en": "Frans Krätzig",
+          "name": "弗兰斯·克雷齐希",
+          "position": "后卫",
+          "number": null,
+          "apps": 4,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/frans-kratzig/player"
+        },
+        {
+          "en": "Bouna Sarr",
+          "name": "布纳·萨尔",
+          "position": "后卫",
+          "number": 20,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/bouna-sarr/player"
+        },
+        {
+          "en": "Sacha Boey",
+          "name": "萨沙·博埃",
+          "position": "后卫",
+          "number": 23,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/391892/player"
+        },
+        {
+          "en": "Daniel Peretz",
+          "name": "丹尼尔·佩雷茨",
+          "position": "门将",
+          "number": 18,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/399036/player"
+        },
+        {
+          "en": "Matteo Perez Vinloef",
+          "name": "马特奥·佩雷斯·温洛夫",
+          "position": "后卫",
+          "number": 41,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/matteo-perez-vinloef/player"
+        },
+        {
+          "en": "Ryan Gravenberch",
+          "name": "瑞安·赫拉芬贝赫",
+          "position": "中场",
+          "number": 38,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/383847/player"
+        }
+      ]
+    },
+    "2024/25": {
+      "competition": "德甲",
+      "source": "https://fcbayern.com/en/club/honours/german-championship/2024-25-season",
+      "players": [
+        {
+          "en": "Michael Olise",
+          "name": "迈克尔·奥利塞",
+          "position": "前锋",
+          "number": 17,
+          "apps": 34,
+          "goals": 12,
+          "source": "https://datencenter.dfb.de/datencenter/personen/michael-akpovie-olise/spieler"
+        },
+        {
+          "en": "Joshua Kimmich",
+          "name": "约书亚·基米希",
+          "position": "中场",
+          "number": 6,
+          "apps": 33,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/joshua-kimmich/player"
+        },
+        {
+          "en": "Harry Kane",
+          "name": "哈里·凯恩",
+          "position": "前锋",
+          "number": 9,
+          "apps": 31,
+          "goals": 26,
+          "source": "https://datencenter.dfb.de/en/data-center/people/harry-kane/player"
+        },
+        {
+          "en": "Leroy Sané",
+          "name": "勒罗伊·萨内",
+          "position": "前锋",
+          "number": 10,
+          "apps": 30,
+          "goals": 11,
+          "source": "https://datencenter.dfb.de/en/data-center/people/leroy-sane/player"
+        },
+        {
+          "en": "Thomas Müller",
+          "name": "托马斯·穆勒",
+          "position": "前锋",
+          "number": 25,
+          "apps": 30,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/thomas-muller/player"
+        },
+        {
+          "en": "Konrad Laimer",
+          "name": "康拉德·莱默尔",
+          "position": "中场",
+          "number": 27,
+          "apps": 29,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/konrad-laimer/player"
+        },
+        {
+          "en": "Kingsley Coman",
+          "name": "金斯利·科曼",
+          "position": "前锋",
+          "number": 11,
+          "apps": 28,
+          "goals": 5,
+          "source": "https://datencenter.dfb.de/en/data-center/people/kingsley-coman/player"
+        },
+        {
+          "en": "Minjae Kim",
+          "name": "金玟哉",
+          "position": "后卫",
+          "number": 3,
+          "apps": 27,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/400968/player"
+        },
+        {
+          "en": "Serge Gnabry",
+          "name": "塞尔日·格纳布里",
+          "position": "前锋",
+          "number": 7,
+          "apps": 27,
+          "goals": 7,
+          "source": "https://datencenter.dfb.de/en/data-center/people/serge-gnabry/player"
+        },
+        {
+          "en": "Leon Goretzka",
+          "name": "莱昂·格雷茨卡",
+          "position": "中场",
+          "number": 8,
+          "apps": 26,
+          "goals": 4,
+          "source": "https://datencenter.dfb.de/en/data-center/people/leon-goretzka/player"
+        },
+        {
+          "en": "Jamal Musiala",
+          "name": "贾马尔·穆西亚拉",
+          "position": "中场",
+          "number": 42,
+          "apps": 25,
+          "goals": 12,
+          "source": "https://datencenter.dfb.de/en/data-center/people/383271/player"
+        },
+        {
+          "en": "Raphaël Guerreiro",
+          "name": "拉斐尔·格雷罗",
+          "position": "后卫",
+          "number": 22,
+          "apps": 23,
+          "goals": 4,
+          "source": "https://datencenter.dfb.de/en/data-center/people/raphael-guerreiro/player"
+        },
+        {
+          "en": "Manuel Neuer",
+          "name": "曼努埃尔·诺伊尔",
+          "position": "门将",
+          "number": 1,
+          "apps": 22,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/manuel-neuer/player"
+        },
+        {
+          "en": "Eric Dier",
+          "name": "埃里克·戴尔",
+          "position": "后卫",
+          "number": 15,
+          "apps": 21,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/eric-dier/player"
+        },
+        {
+          "en": "Aleksandar Pavlović",
+          "name": "亚历山大·帕夫洛维奇",
+          "position": "中场",
+          "number": 45,
+          "apps": 21,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/385291/player"
+        },
+        {
+          "en": "Dayot Upamecano",
+          "name": "达约·于帕梅卡诺",
+          "position": "后卫",
+          "number": 2,
+          "apps": 20,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/dayot-upamecano/player"
+        },
+        {
+          "en": "Alphonso Davies",
+          "name": "阿方索·戴维斯",
+          "position": "后卫",
+          "number": 19,
+          "apps": 19,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/388123/player"
+        },
+        {
+          "en": "João Palhinha",
+          "name": "若昂·帕利尼亚",
+          "position": "中场",
+          "number": 16,
+          "apps": 17,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/joao-palhinha/spieler"
+        },
+        {
+          "en": "Josip Stanišić",
+          "name": "约西普·斯塔尼希奇",
+          "position": "后卫",
+          "number": 44,
+          "apps": 14,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/josip-stanisic/player"
+        },
+        {
+          "en": "Sacha Boey",
+          "name": "萨沙·博埃",
+          "position": "后卫",
+          "number": 23,
+          "apps": 13,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/391892/player"
+        },
+        {
+          "en": "Mathys Tel",
+          "name": "马蒂斯·特尔",
+          "position": "前锋",
+          "number": 39,
+          "apps": 8,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/405047/player"
+        },
+        {
+          "en": "Jonas Urbig",
+          "name": "约纳斯·乌尔比希",
+          "position": "门将",
+          "number": 40,
+          "apps": 8,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/jonas-urbig/spieler"
+        },
+        {
+          "en": "Hiroki Ito",
+          "name": "伊藤洋辉",
+          "position": "后卫",
+          "number": 21,
+          "apps": 6,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/datencenter/personen/hiroki-ito/spieler"
+        },
+        {
+          "en": "Gabriel Vidović",
+          "name": "加布里埃尔·维多维奇",
+          "position": "中场",
+          "number": null,
+          "apps": 4,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/gabriel-vidovic/player"
+        },
+        {
+          "en": "Daniel Peretz",
+          "name": "丹尼尔·佩雷茨",
+          "position": "门将",
+          "number": 18,
+          "apps": 3,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/399036/player"
+        },
+        {
+          "en": "Adam Aznou",
+          "name": "亚当·阿兹努",
+          "position": "后卫",
+          "number": 48,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/411757/player"
+        },
+        {
+          "en": "Sven Ulreich",
+          "name": "斯文·乌尔赖希",
+          "position": "门将",
+          "number": 26,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/sven-ulreich/player"
+        },
+        {
+          "en": "Arijon Ibrahimovic",
+          "name": "阿里扬·伊布拉希莫维奇",
+          "position": "中场",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/395225/player"
+        },
+        {
+          "en": "Jonah Kusi-Asare",
+          "name": "约纳·库西-阿萨雷",
+          "position": "前锋",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/jonah-kusi-asare/spieler"
+        }
+      ]
+    },
+    "2025/26": {
+      "competition": "德甲",
+      "source": "https://fcbayern.com/en/club/honours/german-championship/2025-2026-season",
+      "players": [
+        {
+          "en": "Michael Olise",
+          "name": "迈克尔·奥利塞",
+          "position": "前锋",
+          "number": 17,
+          "apps": 32,
+          "goals": 15,
+          "source": "https://datencenter.dfb.de/datencenter/personen/michael-akpovie-olise/spieler"
+        },
+        {
+          "en": "Luis Díaz",
+          "name": "路易斯·迪亚斯",
+          "position": "前锋",
+          "number": 14,
+          "apps": 32,
+          "goals": 15,
+          "source": "https://datencenter.dfb.de/datencenter/personen/luis-diaz/spieler"
+        },
+        {
+          "en": "Leon Goretzka",
+          "name": "莱昂·格雷茨卡",
+          "position": "中场",
+          "number": 8,
+          "apps": 31,
+          "goals": 5,
+          "source": "https://datencenter.dfb.de/en/data-center/people/leon-goretzka/player"
+        },
+        {
+          "en": "Harry Kane",
+          "name": "哈里·凯恩",
+          "position": "前锋",
+          "number": 9,
+          "apps": 31,
+          "goals": 36,
+          "source": "https://datencenter.dfb.de/en/data-center/people/harry-kane/player"
+        },
+        {
+          "en": "Konrad Laimer",
+          "name": "康拉德·莱默尔",
+          "position": "中场",
+          "number": 27,
+          "apps": 29,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/konrad-laimer/player"
+        },
+        {
+          "en": "Joshua Kimmich",
+          "name": "约书亚·基米希",
+          "position": "中场",
+          "number": 6,
+          "apps": 29,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/joshua-kimmich/player"
+        },
+        {
+          "en": "Jonathan Tah",
+          "name": "约纳坦·塔",
+          "position": "后卫",
+          "number": 4,
+          "apps": 28,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/datencenter/personen/jonathan-tah/spieler"
+        },
+        {
+          "en": "Josip Stanišić",
+          "name": "约西普·斯塔尼希奇",
+          "position": "后卫",
+          "number": 44,
+          "apps": 26,
+          "goals": 2,
+          "source": "https://datencenter.dfb.de/en/data-center/people/josip-stanisic/player"
+        },
+        {
+          "en": "Tom Bischof",
+          "name": "汤姆·比绍夫",
+          "position": "中场",
+          "number": 20,
+          "apps": 26,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/datencenter/personen/tom-bischof/spieler"
+        },
+        {
+          "en": "Lennart Karl",
+          "name": "伦纳特·卡尔",
+          "position": "中场",
+          "number": 42,
+          "apps": 26,
+          "goals": 5,
+          "source": "https://datencenter.dfb.de/datencenter/personen/lennart-karl/spieler"
+        },
+        {
+          "en": "Minjae Kim",
+          "name": "金玟哉",
+          "position": "后卫",
+          "number": 3,
+          "apps": 25,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/400968/player"
+        },
+        {
+          "en": "Dayot Upamecano",
+          "name": "达约·于帕梅卡诺",
+          "position": "后卫",
+          "number": 2,
+          "apps": 24,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/dayot-upamecano/player"
+        },
+        {
+          "en": "Aleksandar Pavlović",
+          "name": "亚历山大·帕夫洛维奇",
+          "position": "中场",
+          "number": 45,
+          "apps": 24,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/385291/player"
+        },
+        {
+          "en": "Nicolas Jackson",
+          "name": "尼古拉斯·雅克松",
+          "position": "前锋",
+          "number": 11,
+          "apps": 23,
+          "goals": 8,
+          "source": "https://datencenter.dfb.de/datencenter/personen/nicolas-jackson/spieler"
+        },
+        {
+          "en": "Manuel Neuer",
+          "name": "曼努埃尔·诺伊尔",
+          "position": "门将",
+          "number": 1,
+          "apps": 22,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/manuel-neuer/player"
+        },
+        {
+          "en": "Serge Gnabry",
+          "name": "塞尔日·格纳布里",
+          "position": "前锋",
+          "number": 7,
+          "apps": 21,
+          "goals": 8,
+          "source": "https://datencenter.dfb.de/en/data-center/people/serge-gnabry/player"
+        },
+        {
+          "en": "Raphaël Guerreiro",
+          "name": "拉斐尔·格雷罗",
+          "position": "后卫",
+          "number": 22,
+          "apps": 18,
+          "goals": 5,
+          "source": "https://datencenter.dfb.de/en/data-center/people/raphael-guerreiro/player"
+        },
+        {
+          "en": "Hiroki Ito",
+          "name": "伊藤洋辉",
+          "position": "后卫",
+          "number": 21,
+          "apps": 16,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/datencenter/personen/hiroki-ito/spieler"
+        },
+        {
+          "en": "Jamal Musiala",
+          "name": "贾马尔·穆西亚拉",
+          "position": "中场",
+          "number": 10,
+          "apps": 15,
+          "goals": 3,
+          "source": "https://datencenter.dfb.de/en/data-center/people/383271/player"
+        },
+        {
+          "en": "Jonas Urbig",
+          "name": "约纳斯·乌尔比希",
+          "position": "门将",
+          "number": 40,
+          "apps": 14,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/jonas-urbig/spieler"
+        },
+        {
+          "en": "Alphonso Davies",
+          "name": "阿方索·戴维斯",
+          "position": "后卫",
+          "number": 19,
+          "apps": 13,
+          "goals": 1,
+          "source": "https://datencenter.dfb.de/en/data-center/people/388123/player"
+        },
+        {
+          "en": "Sacha Boey",
+          "name": "萨沙·博埃",
+          "position": "后卫",
+          "number": 23,
+          "apps": 9,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/391892/player"
+        },
+        {
+          "en": "Bara Sapoko Ndiaye",
+          "name": "巴拉·萨波科·恩迪亚耶",
+          "position": "中场",
+          "number": 39,
+          "apps": 4,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/bara-sapoko-ndiaye/spieler"
+        },
+        {
+          "en": "Wisdom Mike",
+          "name": "维斯多姆·迈克",
+          "position": "前锋",
+          "number": 36,
+          "apps": 4,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/wisdom-mike/spieler"
+        },
+        {
+          "en": "Maycon Cardozo",
+          "name": "迈孔·卡多佐",
+          "position": "前锋",
+          "number": null,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/433103/player"
+        },
+        {
+          "en": "Felipe Chávez",
+          "name": "费利佩·查韦斯",
+          "position": "中场",
+          "number": null,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/406716/player"
+        },
+        {
+          "en": "David Santos Daiber",
+          "name": "大卫·桑托斯·达伊贝尔",
+          "position": "中场",
+          "number": 47,
+          "apps": 2,
+          "goals": 0,
+          "source": "https://fcbayern.com/en/club/honours/german-championship/2025-2026-season"
+        },
+        {
+          "en": "Sven Ulreich",
+          "name": "斯文·乌尔赖希",
+          "position": "门将",
+          "number": 26,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/sven-ulreich/player"
+        },
+        {
+          "en": "Jonah Kusi-Asare",
+          "name": "约纳·库西-阿萨雷",
+          "position": "前锋",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/datencenter/personen/jonah-kusi-asare/spieler"
+        },
+        {
+          "en": "Cassiano Kiala",
+          "name": "卡西亚诺·基亚拉",
+          "position": "后卫",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/data-center/people/416272/player"
+        },
+        {
+          "en": "Deniz Ofli",
+          "name": "德尼兹·厄夫利",
+          "position": "前锋",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/people/408676/player"
+        },
+        {
+          "en": "Erblin Osmani",
+          "name": "埃尔布林·奥斯马尼",
+          "position": "中场",
+          "number": null,
+          "apps": 1,
+          "goals": 0,
+          "source": "https://datencenter.dfb.de/en/people/415830/player"
+        }
+      ]
+    }
+  },
+  "careers": {
+    "Manuel Neuer": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/manuel-neuer/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 12,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2012/13",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2011/12",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2010/11",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2009/10",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2008/09",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2007/08",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2006/07",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 0
+        }
+      ]
+    },
+    "Daniel Peretz": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/399036/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Sven Ulreich": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/sven-ulreich/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 11,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 6,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 9,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 5,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2012/13",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2011/12",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2010/11",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2009/10",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2007/08",
+          "competition": "德甲",
+          "apps": 11,
+          "goals": 0
+        }
+      ]
+    },
+    "Dayot Upamecano": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/dayot-upamecano/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 20,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 1
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 1
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 0
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 15,
+          "goals": 0
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 3
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 12,
+          "goals": 0
+        }
+      ]
+    },
+    "Minjae Kim": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/400968/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 1
+        }
+      ]
+    },
+    "Matthijs de Ligt": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/matthijs-de-ligt/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 3
+        }
+      ]
+    },
+    "Eric Dier": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/eric-dier/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 15,
+          "goals": 0
+        }
+      ]
+    },
+    "Alphonso Davies": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/388123/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 6,
+          "goals": 1
+        }
+      ]
+    },
+    "Bouna Sarr": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/bouna-sarr/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 5,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 8,
+          "goals": 0
+        }
+      ]
+    },
+    "Sacha Boey": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/391892/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 9,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        }
+      ]
+    },
+    "Konrad Laimer": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/konrad-laimer/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 3
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 4
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 3,
+          "goals": 0
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 2
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 1
+        },
+        {
+          "club": "RB Leipzig",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 0
+        }
+      ]
+    },
+    "Noussair Mazraoui": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/noussair-mazraoui/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 1
+        }
+      ]
+    },
+    "Matteo Perez Vinloef": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/matteo-perez-vinloef/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Joshua Kimmich": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/joshua-kimmich/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 4
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 0
+        }
+      ]
+    },
+    "Leon Goretzka": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/leon-goretzka/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 4
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 8
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 4
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 5
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 1
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 10,
+          "goals": 0
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 4
+        }
+      ]
+    },
+    "Bryan Zaragoza": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/422183/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 7,
+          "goals": 0
+        }
+      ]
+    },
+    "Raphaël Guerreiro": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/raphael-guerreiro/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 18,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 4
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 20,
+          "goals": 3
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 4
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 4
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 5
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 8
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 2
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 9,
+          "goals": 1
+        },
+        {
+          "club": "Borussia Dortmund",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 6
+        }
+      ]
+    },
+    "Ryan Gravenberch": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/383847/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 0
+        }
+      ]
+    },
+    "Mathys Tel": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/405047/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 8,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 7
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 5
+        }
+      ]
+    },
+    "Jamal Musiala": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/383271/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 15,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 12
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 10
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 12
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Aleksandar Pavlović": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/385291/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 2
+        }
+      ]
+    },
+    "Arijon Ibrahimovic": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/395225/player",
+      "history": [
+        {
+          "club": "1. FC Heidenheim",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Adam Aznou": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/411757/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        }
+      ]
+    },
+    "Frans Krätzig": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/frans-kratzig/player",
+      "history": [
+        {
+          "club": "VfB Stuttgart",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "1. FC Heidenheim",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 16,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        }
+      ]
+    },
+    "Serge Gnabry": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/serge-gnabry/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 7
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 10,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 14
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 14
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 10
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 12
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 10
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 10
+        },
+        {
+          "club": "Werder Bremen",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 11
+        }
+      ]
+    },
+    "Harry Kane": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/harry-kane/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 36
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 26
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 36
+        }
+      ]
+    },
+    "Leroy Sané": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/leroy-sane/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 11
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 7
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 6
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 8
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 3
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Kingsley Coman": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/kingsley-coman/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 17,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 24,
+          "goals": 4
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 21,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 4
+        }
+      ]
+    },
+    "Eric Maxim Choupo-Moting": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/eric-maxim-choupo-moting/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 10
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 20,
+          "goals": 4
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 22,
+          "goals": 3
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 3
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 6
+        },
+        {
+          "club": "FC Schalke 04",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 9
+        },
+        {
+          "club": "1. FSV Mainz 05",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 10
+        },
+        {
+          "club": "1. FSV Mainz 05",
+          "season": "2012/13",
+          "competition": "德甲",
+          "apps": 8,
+          "goals": 0
+        },
+        {
+          "club": "1. FSV Mainz 05",
+          "season": "2011/12",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 10
+        },
+        {
+          "club": "Hamburger SV",
+          "season": "2010/11",
+          "competition": "德甲",
+          "apps": 10,
+          "goals": 2
+        },
+        {
+          "club": "1. FC Nürnberg",
+          "season": "2009/10",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 5
+        },
+        {
+          "club": "Hamburger SV",
+          "season": "2007/08",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 0
+        }
+      ]
+    },
+    "Thomas Müller": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/thomas-muller/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 7
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 11
+        },
+        {
+          "club": "Bayern München",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 6
+        },
+        {
+          "club": "Bayern München",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 8
+        },
+        {
+          "club": "Bayern München",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 5
+        },
+        {
+          "club": "Bayern München",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 20
+        },
+        {
+          "club": "Bayern München",
+          "season": "2014/15",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 13
+        },
+        {
+          "club": "Bayern München",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 13
+        },
+        {
+          "club": "Bayern München",
+          "season": "2012/13",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 13
+        },
+        {
+          "club": "Bayern München",
+          "season": "2011/12",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 7
+        },
+        {
+          "club": "Bayern München",
+          "season": "2010/11",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 12
+        },
+        {
+          "club": "Bayern München",
+          "season": "2009/10",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 13
+        },
+        {
+          "club": "Bayern München",
+          "season": "2008/09",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        }
+      ]
+    },
+    "Lovro Zvonarek": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/409218/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 5,
+          "goals": 1
+        }
+      ]
+    },
+    "Josip Stanišić": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/josip-stanisic/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 2
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 14,
+          "goals": 0
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 20,
+          "goals": 3
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 14,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Gabriel Vidović": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/gabriel-vidovic/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        },
+        {
+          "club": "1. FSV Mainz 05",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 3,
+          "goals": 0
+        }
+      ]
+    },
+    "Jonas Urbig": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/jonas-urbig/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 14,
+          "goals": 0
+        },
+        {
+          "club": "1. FC Köln",
+          "season": "2024/25",
+          "competition": "德乙",
+          "apps": 10,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 8,
+          "goals": 0
+        },
+        {
+          "club": "SpVgg Greuther Fürth",
+          "season": "2023/24",
+          "competition": "德乙",
+          "apps": 33,
+          "goals": 0
+        },
+        {
+          "club": "Jahn Regensburg",
+          "season": "2022/23",
+          "competition": "德乙",
+          "apps": 17,
+          "goals": 0
+        }
+      ]
+    },
+    "Hiroki Ito": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/hiroki-ito/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 16,
+          "goals": 1
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 6,
+          "goals": 1
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 0
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 30,
+          "goals": 1
+        },
+        {
+          "club": "VfB Stuttgart",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 1
+        }
+      ]
+    },
+    "Jonah Kusi-Asare": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/jonah-kusi-asare/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Michael Olise": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/michael-akpovie-olise/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 15
+        },
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 34,
+          "goals": 12
+        }
+      ]
+    },
+    "Jonathan Tah": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/jonathan-tah/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 2
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 3
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 4
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 1
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 2
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2020/21",
+          "competition": "德甲",
+          "apps": 27,
+          "goals": 1
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2019/20",
+          "competition": "德甲",
+          "apps": 25,
+          "goals": 0
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2018/19",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 3
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2017/18",
+          "competition": "德甲",
+          "apps": 28,
+          "goals": 0
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2016/17",
+          "competition": "德甲",
+          "apps": 19,
+          "goals": 1
+        },
+        {
+          "club": "Bayer Leverkusen",
+          "season": "2015/16",
+          "competition": "德甲",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "club": "Fortuna Düsseldorf",
+          "season": "2014/15",
+          "competition": "德乙",
+          "apps": 23,
+          "goals": 0
+        },
+        {
+          "club": "Hamburger SV",
+          "season": "2013/14",
+          "competition": "德甲",
+          "apps": 16,
+          "goals": 0
+        }
+      ]
+    },
+    "Tom Bischof": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/tom-bischof/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 3
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 31,
+          "goals": 5
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "season": "2023/24",
+          "competition": "德甲",
+          "apps": 13,
+          "goals": 0
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "season": "2022/23",
+          "competition": "德甲",
+          "apps": 11,
+          "goals": 0
+        },
+        {
+          "club": "TSG Hoffenheim",
+          "season": "2021/22",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Bara Sapoko Ndiaye": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/bara-sapoko-ndiaye/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        }
+      ]
+    },
+    "Lennart Karl": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/lennart-karl/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 5
+        }
+      ]
+    },
+    "Nicolas Jackson": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/nicolas-jackson/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 23,
+          "goals": 8
+        }
+      ]
+    },
+    "Luis Díaz": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/luis-diaz/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 32,
+          "goals": 15
+        }
+      ]
+    },
+    "Wisdom Mike": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/wisdom-mike/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 4,
+          "goals": 0
+        }
+      ]
+    },
+    "Nathaniel Brown": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/nathaniel-brown/spieler",
+      "history": [
+        {
+          "club": "Eintracht Frankfurt",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 33,
+          "goals": 4
+        },
+        {
+          "club": "Eintracht Frankfurt",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 26,
+          "goals": 3
+        },
+        {
+          "club": "1. FC Nürnberg",
+          "season": "2023/24",
+          "competition": "德乙",
+          "apps": 29,
+          "goals": 0
+        },
+        {
+          "club": "1. FC Nürnberg",
+          "season": "2022/23",
+          "competition": "德乙",
+          "apps": 11,
+          "goals": 1
+        }
+      ]
+    },
+    "Ismael Saibari": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/ismael-saibari/spieler",
+      "history": []
+    },
+    "João Palhinha": {
+      "source": "https://datencenter.dfb.de/datencenter/personen/joao-palhinha/spieler",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2024/25",
+          "competition": "德甲",
+          "apps": 17,
+          "goals": 0
+        }
+      ]
+    },
+    "Maycon Cardozo": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/433103/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        }
+      ]
+    },
+    "Felipe Chávez": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/406716/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        }
+      ]
+    },
+    "David Santos Daiber": {
+      "source": "https://fcbayern.com/en/club/honours/german-championship/2025-2026-season",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 2,
+          "goals": 0
+        }
+      ]
+    },
+    "Cassiano Kiala": {
+      "source": "https://datencenter.dfb.de/en/data-center/people/416272/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Deniz Ofli": {
+      "source": "https://datencenter.dfb.de/en/people/408676/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    },
+    "Erblin Osmani": {
+      "source": "https://datencenter.dfb.de/en/people/415830/player",
+      "history": [
+        {
+          "club": "Bayern München",
+          "season": "2025/26",
+          "competition": "德甲",
+          "apps": 1,
+          "goals": 0
+        }
+      ]
+    }
+  }
+}

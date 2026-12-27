@@ -1,0 +1,2 @@
+.v3-history-link { display:inline-flex; align-items:center; justify-content:center; min-height:44px; font-size:14px; text-decoration:none; color:var(--red-dark); }
+.compact-sync [data-export-calendar] { white-space:nowrap; color:var(--red-dark); }

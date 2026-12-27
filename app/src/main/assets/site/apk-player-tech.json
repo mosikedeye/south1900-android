@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "season": "2026/27",
+  "checked": "2026-12-26",
+  "competition": "德甲",
+  "players": {
+    "1": {
+      "source": "https://www.bundesliga.com/en/player/manuel-neuer",
+      "asOf": "2026-12-26",
+      "stats": {
+        "saves": 9,
+        "ownGoals": 0,
+        "apps": 5,
+        "sprints": 4,
+        "intensive": 31,
+        "distance": 25.6,
+        "speed": 27.28,
+        "fouls": 0,
+        "yellows": 0,
+        "cleanSheets": 2
+      }
+    },
+    "2": {
+      "source": "https://www.bundesliga.com/en/player/dayot-upamecano",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 4,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 13,
+        "woodwork": 1,
+        "duels": 135,
+        "aerial": 29,
+        "fouls": 16,
+        "yellows": 3,
+        "apps": 12,
+        "sprints": 179,
+        "intensive": 669,
+        "distance": 123.8,
+        "speed": 33.55,
+        "crosses": 0
+      }
+    },
+    "3": {
+      "source": "https://www.bundesliga.com/en/player/minjae-kim",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 0,
+        "woodwork": 0,
+        "duels": 64,
+        "aerial": 15,
+        "fouls": 10,
+        "yellows": 1,
+        "apps": 9,
+        "sprints": 128,
+        "intensive": 487,
+        "distance": 81.3,
+        "speed": 33.84,
+        "crosses": 2
+      }
+    },
+    "4": {
+      "source": "https://www.bundesliga.com/en/player/jonathan-tah",
+      "asOf": "2026-12-23",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 2,
+        "woodwork": 0,
+        "duels": 65,
+        "aerial": 19,
+        "fouls": 7,
+        "yellows": 1,
+        "apps": 10,
+        "sprints": 107,
+        "intensive": 442,
+        "distance": 97.7,
+        "speed": 32.09,
+        "crosses": 0
+      }
+    },
+    "6": {
+      "source": "https://www.bundesliga.com/en/player/joshua-kimmich",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 1,
+        "assists": 3,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 12,
+        "woodwork": 0,
+        "duels": 63,
+        "aerial": 3,
+        "fouls": 1,
+        "yellows": 0,
+        "apps": 10,
+        "sprints": 91,
+        "intensive": 545,
+        "distance": 114.6,
+        "speed": 31.4,
+        "crosses": 9
+      }
+    },
+    "7": {
+      "source": "https://www.bundesliga.com/en/player/serge-gnabry",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 1,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 12,
+        "woodwork": 1,
+        "duels": 19,
+        "aerial": 2,
+        "fouls": 1,
+        "yellows": 0,
+        "apps": 7,
+        "sprints": 32,
+        "intensive": 224,
+        "distance": 33.1,
+        "speed": 32.08,
+        "crosses": 2
+      }
+    },
+    "8": {
+      "source": "https://www.bundesliga.com/en/player/tom-bischof",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 0,
+        "assists": 4,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 18,
+        "woodwork": 0,
+        "duels": 96,
+        "aerial": 1,
+        "fouls": 10,
+        "yellows": 0,
+        "apps": 13,
+        "sprints": 47,
+        "intensive": 507,
+        "distance": 105.1,
+        "speed": 30.63,
+        "crosses": 4
+      }
+    },
+    "9": {
+      "source": "https://www.bundesliga.com/en/player/harry-kane",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 4,
+        "assists": 7,
+        "penalties": 2,
+        "penaltiesScored": 1,
+        "shots": 43,
+        "woodwork": 3,
+        "duels": 65,
+        "aerial": 12,
+        "fouls": 2,
+        "yellows": 0,
+        "apps": 10,
+        "sprints": 34,
+        "intensive": 329,
+        "distance": 91.6,
+        "speed": 32.09,
+        "crosses": 1
+      }
+    },
+    "10": {
+      "source": "https://www.bundesliga.com/en/player/jamal-musiala",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 1,
+        "assists": 1,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 8,
+        "woodwork": 0,
+        "duels": 29,
+        "aerial": 1,
+        "fouls": 2,
+        "yellows": 0,
+        "apps": 4,
+        "sprints": 30,
+        "intensive": 128,
+        "distance": 22.8,
+        "speed": 31.6,
+        "crosses": 0
+      }
+    },
+    "11": {
+      "source": "https://www.bundesliga.com/en/player/nathaniel-brown",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 3,
+        "assists": 2,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 21,
+        "woodwork": 0,
+        "duels": 89,
+        "aerial": 3,
+        "fouls": 4,
+        "yellows": 0,
+        "apps": 14,
+        "sprints": 150,
+        "intensive": 677,
+        "distance": 119.6,
+        "speed": 33.41,
+        "crosses": 3
+      }
+    },
+    "14": {
+      "source": "https://www.bundesliga.com/en/player/luis-diaz",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 5,
+        "assists": 1,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 26,
+        "woodwork": 0,
+        "duels": 85,
+        "aerial": 7,
+        "fouls": 15,
+        "yellows": 0,
+        "apps": 10,
+        "sprints": 150,
+        "intensive": 604,
+        "distance": 88.7,
+        "speed": 33.57,
+        "crosses": 6
+      }
+    },
+    "17": {
+      "source": "https://www.bundesliga.com/en/player/michael-olise",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 7,
+        "assists": 3,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 47,
+        "woodwork": 3,
+        "duels": 137,
+        "aerial": 1,
+        "fouls": 4,
+        "yellows": 1,
+        "apps": 12,
+        "sprints": 233,
+        "intensive": 853,
+        "distance": 126.3,
+        "speed": 33.98,
+        "crosses": 29
+      }
+    },
+    "19": {
+      "source": "https://www.bundesliga.com/en/player/alphonso-davies",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 0,
+        "assists": 3,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 6,
+        "woodwork": 0,
+        "duels": 85,
+        "aerial": 10,
+        "fouls": 2,
+        "yellows": 0,
+        "apps": 10,
+        "sprints": 193,
+        "intensive": 646,
+        "distance": 80.3,
+        "speed": 36.7,
+        "crosses": 4
+      }
+    },
+    "21": {
+      "source": "https://www.bundesliga.com/en/player/hiroki-ito",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 0,
+        "woodwork": 0,
+        "duels": 7,
+        "aerial": 2,
+        "fouls": 0,
+        "yellows": 0,
+        "apps": 5,
+        "sprints": 23,
+        "intensive": 87,
+        "distance": 13.2,
+        "speed": 31.42,
+        "crosses": 0
+      }
+    },
+    "23": {
+      "source": "https://www.bundesliga.com/en/player/sacha-boey",
+      "asOf": null,
+      "reason": "德甲官网缓存仍为赛季初旧数据，未纳入当前技术统计"
+    },
+    "26": {
+      "source": "https://www.bundesliga.com/en/player/sven-ulreich",
+      "asOf": "2026-12-21",
+      "stats": {
+        "saves": 11,
+        "ownGoals": 0,
+        "apps": 2,
+        "sprints": 1,
+        "intensive": 5,
+        "distance": 11.8,
+        "speed": 26.48,
+        "fouls": 0,
+        "yellows": 0,
+        "cleanSheets": 1
+      }
+    },
+    "27": {
+      "source": "https://www.bundesliga.com/en/player/konrad-laimer",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 1,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 11,
+        "woodwork": 0,
+        "duels": 65,
+        "aerial": 6,
+        "fouls": 15,
+        "yellows": 3,
+        "apps": 8,
+        "sprints": 135,
+        "intensive": 470,
+        "distance": 77.4,
+        "speed": 33.62,
+        "crosses": 5
+      }
+    },
+    "34": {
+      "source": "https://www.bundesliga.com/en/player/ismael-saibari",
+      "asOf": "2026-12-25",
+      "stats": {
+        "goals": 2,
+        "assists": 3,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 20,
+        "woodwork": 0,
+        "duels": 43,
+        "aerial": 1,
+        "fouls": 5,
+        "yellows": 0,
+        "apps": 8,
+        "sprints": 107,
+        "intensive": 375,
+        "distance": 47.8,
+        "speed": 33.22,
+        "crosses": 2
+      }
+    },
+    "39": {
+      "source": "https://www.bundesliga.com/en/player/bara-sapoko-ndiaye",
+      "asOf": "2026-12-23",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 1,
+        "woodwork": 0,
+        "duels": 6,
+        "aerial": 0,
+        "fouls": 0,
+        "yellows": 0,
+        "apps": 3,
+        "sprints": 10,
+        "intensive": 43,
+        "distance": 7.2,
+        "speed": 30.6,
+        "crosses": 0
+      }
+    },
+    "40": {
+      "source": "https://www.bundesliga.com/en/player/jonas-urbig",
+      "asOf": "2026-12-25",
+      "stats": {
+        "saves": 20,
+        "ownGoals": 0,
+        "apps": 8,
+        "sprints": 12,
+        "intensive": 57,
+        "distance": 43.5,
+        "speed": 30.98,
+        "fouls": 0,
+        "yellows": 0,
+        "cleanSheets": 2
+      }
+    },
+    "42": {
+      "source": "https://www.bundesliga.com/en/player/lennart-karl",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 2,
+        "assists": 2,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 22,
+        "woodwork": 2,
+        "duels": 63,
+        "aerial": 0,
+        "fouls": 1,
+        "yellows": 0,
+        "apps": 13,
+        "sprints": 143,
+        "intensive": 609,
+        "distance": 88.6,
+        "speed": 33.24,
+        "crosses": 2
+      }
+    },
+    "44": {
+      "source": "https://www.bundesliga.com/en/player/josip-stanisic",
+      "asOf": "2026-12-24",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 6,
+        "woodwork": 0,
+        "duels": 75,
+        "aerial": 11,
+        "fouls": 5,
+        "yellows": 2,
+        "apps": 13,
+        "sprints": 197,
+        "intensive": 769,
+        "distance": 119.2,
+        "speed": 33.34,
+        "crosses": 8
+      }
+    },
+    "45": {
+      "source": "https://www.bundesliga.com/en/player/aleksandar-pavlovic",
+      "asOf": "2026-12-25",
+      "stats": {
+        "goals": 2,
+        "assists": 1,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 10,
+        "woodwork": 0,
+        "duels": 109,
+        "aerial": 8,
+        "fouls": 15,
+        "yellows": 1,
+        "apps": 12,
+        "sprints": 152,
+        "intensive": 919,
+        "distance": 147.8,
+        "speed": 32.71,
+        "crosses": 1
+      }
+    },
+    "47": {
+      "source": "https://www.bundesliga.com/en/player/david-santos-daiber",
+      "asOf": "2026-12-26",
+      "stats": {
+        "goals": 0,
+        "assists": 0,
+        "penalties": 0,
+        "penaltiesScored": 0,
+        "shots": 0,
+        "woodwork": 0,
+        "duels": 0,
+        "aerial": 0,
+        "fouls": 0,
+        "yellows": 0,
+        "apps": 0,
+        "sprints": 0,
+        "intensive": 0,
+        "distance": 0,
+        "speed": 0,
+        "crosses": 0
+      }
+    }
+  },
+  "cleanSheets": {
+    "asOf": "2026-12-18",
+    "verified": "2026-12-26",
+    "scope": "2026/27 德甲已完赛14轮；整场零封按拜仁官方比分和门将首发且未被换下的实际阵容逐场核对，不含杯赛。",
+    "matches": [
+      {
+        "round": 2,
+        "date": "2026-09-05",
+        "opponent": "沙尔克04",
+        "score": "0:0",
+        "number": 1,
+        "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-schalke-04-fc-bayern-muenchen-05-09-2026/lineup"
+      },
+      {
+        "round": 4,
+        "date": "2026-09-18",
+        "opponent": "柏林联合",
+        "score": "7:0",
+        "number": 1,
+        "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-1-fc-union-berlin-19-09-2026/lineup"
+      },
+      {
+        "round": 11,
+        "date": "2026-11-28",
+        "opponent": "汉堡",
+        "score": "0:0",
+        "number": 40,
+        "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/hamburger-sv-fc-bayern-muenchen-28-11-2026/lineup"
+      },
+      {
+        "round": 12,
+        "date": "2026-12-04",
+        "opponent": "帕德博恩",
+        "score": "1:0",
+        "number": 26,
+        "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sc-paderborn-07-05-12-2026/lineup"
+      },
+      {
+        "round": 14,
+        "date": "2026-12-18",
+        "opponent": "云达不来梅",
+        "score": "2:0",
+        "number": 40,
+        "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/lineup"
+      }
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "checked": "2026-12-26",
+  "context": "最近官方比赛人员名单为12月18日；俱乐部较新康复报道截至12月22日。信息不是实时医疗证明，冬歇后状态可能变化。",
+  "statuses": {
+    "1": {
+      "kind": "rehab",
+      "asOf": "2026-12-22",
+      "detail": "右足肌腱部分撕裂，12月22日已恢复单独场地训练及门将专项练习；尚未确认恢复比赛。",
+      "return": "复出日期未公布",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/12/manuel-neuer-trains-individually-on-the-pitch",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14"
+      ]
+    },
+    "9": {
+      "kind": "injured",
+      "asOf": "2026-12-17",
+      "detail": "11月20日左踝韧带撕裂，11月21日已手术，12月17日仍列长期伤缺。",
+      "return": "准确复出日期未公布",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/11/successful-surgery-for-harry-kane",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14"
+      ]
+    },
+    "10": {
+      "kind": "injured",
+      "asOf": "2026-12-17",
+      "detail": "右大腿后侧肌肉受伤，12月17日仍列长期伤缺。",
+      "return": "准确复出日期未公布",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/11/jamal-musiala-sustains-muscular-injury",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14"
+      ]
+    },
+    "27": {
+      "kind": "injured",
+      "asOf": "2026-12-17",
+      "detail": "右踝肌腱脱位，11月29日已手术，12月17日仍列长期伤缺。",
+      "return": "准确复出日期未公布",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/11/successful-surgery-for-konrad-laimer",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14"
+      ]
+    },
+    "34": {
+      "kind": "rehab",
+      "asOf": "2026-12-22",
+      "detail": "10月底踝关节韧带撕裂，12月17日恢复跑步训练，12月21–22日继续个人康复。",
+      "return": "孔帕尼12月17日预计1月底或2月初回归，非确定日期",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/12/ismael-saibari-resumes-running-training",
+        "https://app.fcbayern.com/en/news/2026/12/serge-gnabry-ismael-saibari-complete-individual-training-sessions",
+        "https://fcbayern.com/en/news/2026/12/manuel-neuer-trains-individually-on-the-pitch"
+      ]
+    },
+    "7": {
+      "kind": "returned",
+      "asOf": "2026-12-22",
+      "detail": "大腿后侧伤愈，12月18日重返首发并踢至75分钟；冬歇期继续训练恢复完整比赛状态。",
+      "return": "已于12月18日出场，之后的首发尚待确认",
+      "sources": [
+        "https://app.fcbayern.com/en/news/2026/12/serge-gnabry-ismael-saibari-complete-individual-training-sessions",
+        "https://fcbayern.com/en/news/2026/12/manuel-neuer-trains-individually-on-the-pitch"
+      ]
+    },
+    "17": {
+      "kind": "returned",
+      "asOf": "2026-12-18",
+      "detail": "此前脚部伤病，12月18日已回到首发。",
+      "return": "已出场，不保证下场首发",
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-munchen-verletzte-olise-urbig-musiala-kane-kimmich-ausfalle-werder-bremen-40462",
+        "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/lineup",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+      ]
+    },
+    "40": {
+      "kind": "returned",
+      "asOf": "2026-12-18",
+      "detail": "此前头部伤病，12月18日已回到首发。",
+      "return": "已出场，不保证下场首发",
+      "sources": [
+        "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-munchen-verletzte-olise-urbig-musiala-kane-kimmich-ausfalle-werder-bremen-40462",
+        "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/lineup",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+      ]
+    },
+    "45": {
+      "kind": "uncertain",
+      "asOf": "2026-12-19",
+      "detail": "12月18日因感染缺席不来梅比赛；暂无复出信息。",
+      "return": "赛前再核对",
+      "sources": [
+        "https://fcbayern.com/en/news/2026/12/analysis-of-bunde",
+        "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+      ]
+    },
+    "6": {
+      "kind": "discipline",
+      "asOf": "2026-12-18",
+      "detail": "11月28日联赛红牌，DFB12月10日维持三场联赛停赛。12月18日不来梅为本次最后一轮停赛。",
+      "return": "本次处罚已执行完；下场报名与适赛仍待官宣",
+      "sources": [
+        "https://www.dfb.de/news/dfb-sportgericht-drei-spiele-sperre-fuer-kimmich/",
+        "https://www.dfb.de/news/drei-spiele-sperre-fuer-muenchens-kimmich/",
+        "https://www.bundesliga.com/de/bundesliga/news/fc-bayern-munchen-verletzte-olise-urbig-musiala-kane-kimmich-ausfalle-werder-bremen-40462",
+        "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/tsg-hoffenheim-fc-bayern-muenchen-12-12-2026/liveticker"
+      ]
+    }
+  },
+  "latestLineup": {
+    "date": "2026-12-18",
+    "competition": "德甲",
+    "opponent": "云达不莱梅",
+    "formation": "4-2-3-1",
+    "rows": [
+      [
+        7
+      ],
+      [
+        14,
+        42,
+        17
+      ],
+      [
+        11,
+        8
+      ],
+      [
+        19,
+        3,
+        2,
+        44
+      ],
+      [
+        40
+      ]
+    ],
+    "source": "https://fcbayern.com/en/matches/profis/bundesliga/2026-2027/fc-bayern-muenchen-sv-werder-bremen-19-12-2026/lineup",
+    "formationSource": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
+  },
+  "nextVerified": {
+    "date": "2027-01-09",
+    "competition": "德甲",
+    "home": "BMG",
+    "away": "FCB",
+    "source": "https://fcbayern.com/en/news/2026/11/bundesliga-fixtures-up-to-matchday-18-scheduled"
+  }
+}
